@@ -64,3 +64,27 @@ $('#form').onsubmit = e => {
   $('#status').textContent = `Thank you, ${f.get('name')}. Demo request noted for ${f.get('date')}. No data was sent.`;
   e.target.reset();
 };
+.website-footer {
+    text-align: center;
+    padding: 25px 10px;
+    background-color: #111827;
+    color: white;
+    margin-top: 30px;
+}
+
+.website-footer p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.designer-name {
+    color: #60a5fa;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.designer-name:hover {
+    color: white;
+    text-decoration: underline;
+}
